@@ -1,0 +1,17 @@
+class CastleDinner
+  def self.check_food?(food)
+    food == "Mushroom pasties" ? "Mushroom pasties" : nil
+  end
+
+  def self.check_drink?(drink)
+    drink.downcase.includes?('i') ? drink : nil
+  end
+
+  def self.replace_drink(drink)
+    if check_drink?(drink)
+      drink
+    else
+      "Apple juice"
+    end
+  end
+end
